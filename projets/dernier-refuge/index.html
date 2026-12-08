@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dernier Refuge, projet d’Ilyes Brahim</title>
+<meta name="description" content="On accueille des survivants, on coupe du bois et on garde le feu allumé jusqu&#39;au matin. Le jeu tourne dans une page web, au clavier comme au doigt.">
+<meta name="theme-color" content="#131110">
+<link rel="canonical" href="https://ilyesbrhm.github.io/projets/dernier-refuge/">
+<link rel="alternate" hreflang="fr" href="https://ilyesbrhm.github.io/projets/dernier-refuge/">
+<link rel="alternate" hreflang="en" href="https://ilyesbrhm.github.io/en/projects/dernier-refuge/">
+<link rel="alternate" hreflang="x-default" href="https://ilyesbrhm.github.io/projets/dernier-refuge/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Dernier Refuge, projet d&#39;Ilyes Brahim">
+<meta property="og:description" content="On accueille des survivants, on coupe du bois et on garde le feu allumé jusqu&#39;au matin. Le jeu tourne dans une page web, au clavier comme au doigt.">
+<meta property="og:url" content="https://ilyesbrhm.github.io/projets/dernier-refuge/">
+<meta property="og:image" content="https://ilyesbrhm.github.io/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le bureau d&#39;Ilyes Brahim : son nom en relief au mur, un écran, un PC et un calendrier de mars 2027.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../images/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&amp;display=swap">
+<link rel="stylesheet" href="../../style.css">
+<script>
+document.documentElement.classList.add("js");
+var REPERES = "main :is(section, article, h1, h2, h3, p, li, figure, dt, dd, pre)";
+function reprendre() {
+  try {
+    var p = sessionStorage.getItem("place"), x = p && document.querySelectorAll(REPERES)[p.split(",")[0]]; if (!x) return;
+    sessionStorage.removeItem("place"); scrollBy(0, x.getBoundingClientRect().top - p.split(",")[1]);
+  } catch (x) {}
+}
+addEventListener("pagereveal", function (ev) {
+  reprendre();
+  try {
+    var z = sessionStorage.getItem("zoom"), s = document.documentElement.style; sessionStorage.removeItem("zoom");
+    if (!z || !ev.viewTransition) return;
+    z = z.split(","); s.setProperty("--ox", z[0] + "px"); s.setProperty("--oy", z[1] + "px"); s.setProperty("--zoom", z[2]);
+    ev.viewTransition.finished.then(function () { s.removeProperty("--zoom"); });
+  } catch (x) {}
+});
+</script>
+<script src="../../script.js" defer></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="signature" href="../../">Ilyes Brahim</a>
+  <nav aria-label="Pages du site">
+    <a href="../../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 21h8M8.500 21 5.300 12.300l5-5.600"/><path d="M12.700 4.200 9.900 7l2.600 6.700 7-7z"/><path d="M18.300 11.400a2.600 2.600 0 0 1-1.400 1.400"/></svg>Accueil</a>
+    <a href="../../projets/" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.800" y="4" width="18.400" height="12.200" rx="1.600"/><path d="M12 16.200V20M8 20.300h8"/></svg>Projets</a>
+    <a href="../../parcours/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.500 2.800h5v3.700h-5z"/><rect x="7" y="6.500" width="10" height="8.300" rx="1.300"/><path d="M10 9.500v2M12 9.500v2M14 9.500v2M12 14.800v2.700a3.500 3.500 0 0 1-3.500 3.500H4"/></svg>Parcours</a>
+    <a href="../../competences/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.800" y="3" width="14.400" height="18" rx="2"/><path d="M15.600 3v18M8.200 8h4M8.200 11.500h4"/></svg>Compétences</a>
+    <a href="../../contact/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.800" y="5" width="18.400" height="14" rx="2"/><path d="m3.600 6.800 8.400 6.400 8.400-6.400"/></svg>Contact</a>
+  </nav>
+  <div class="langues" role="group" aria-label="Langue">
+    <span lang="fr" title="Français" aria-current="true">FR</span>
+    <a href="../../en/projects/dernier-refuge/" lang="en" hreflang="en" title="English" aria-label="English">EN</a>
+  </div>
+</header>
+
+<main id="contenu">
+<article class="projet" style="--c:#ffa14a">
+  <div class="scene" id="scene">
+    <figure class="ecran-plat"><img src="../../images/projets/refuge-1-1200.webp" srcset="../../images/projets/refuge-1-800.webp 800w, ../../images/projets/refuge-1-1200.webp 1200w, ../../images/projets/refuge-1-2000.webp 2000w" sizes="(max-width: 1000px) 94vw, min(66vw, 158svh)" width="1600" height="1000" alt="Écran titre de Dernier Refuge : un feu de camp dans une clairière, la nuit." fetchpriority="high" decoding="async" style="view-transition-name:image-refuge"></figure>
+
+    <button class="touche claire jouer" id="jouer" type="button" data-jeu="refuge" data-src="../../jeux/dernier-refuge/index.html">Jouer</button>
+    <div class="commandes" data-titre="Dernier Refuge" hidden><p>Au clavier, à la souris ou au doigt. Le jeu explique le reste.</p><button class="touche" type="button" data-grand>Plein écran</button><button class="touche" type="button" data-quitter>Quitter</button></div>
+  </div>
+  <div>
+    <h1>Dernier Refuge</h1>
+    <p class="sorte">Jeu 3D dans le navigateur, octobre 2026</p>
+    <p class="resume">On accueille des survivants, on coupe du bois et on garde le feu allumé jusqu’au matin. Le jeu tourne dans une page web, au clavier comme au doigt.</p>
+    <p class="actions"><a class="touche" href="https://github.com/IlyesBrhm/Dernier-Refuge" target="_blank" rel="noopener">Code sur GitHub</a></p>
+    <ul class="faits">
+      <li>Cycle jour et nuit, feu de camp à entretenir, file de survivants à installer dans les tentes.</li>
+      <li>Rendu 3D avec three.js, et passage automatique en 2D quand la 3D n’est pas disponible.</li>
+      <li>Sauvegarde en double exemplaire, avec contrôle d’intégrité.</li>
+      <li>Plus de 900 tests automatisés.</li>
+      <li>Développé avec des agents IA (Claude Code), encadrés par des règles, des relectures et des tests obligatoires.</li>
+    </ul>
+    <dl>
+      <dt>Outils</dt><dd>TypeScript, three.js, Vite, Vitest</dd>
+    </dl>
+  </div>
+</article>
+
+<section class="vues" aria-label="Autres images">
+  <figure><button type="button" data-loupe="../../images/projets/refuge-2-2000.webp" aria-label="Agrandir : Le camp en plein jour, vu de dessus."><span class="ecran-plat a-allumer" style="display:block"><img src="../../images/projets/refuge-2-1200.webp" srcset="../../images/projets/refuge-2-800.webp 800w, ../../images/projets/refuge-2-1200.webp 1200w, ../../images/projets/refuge-2-2000.webp 2000w" sizes="(max-width: 900px) 92vw, 30vw" width="1600" height="1000" alt="Le camp en plein jour, vu de dessus." loading="lazy" decoding="async"></span></button><figcaption>Le jour, on coupe du bois et on installe les survivants.</figcaption></figure>
+  <figure><button type="button" data-loupe="../../images/projets/refuge-3-2000.webp" aria-label="Agrandir : Le camp au coucher du soleil, presque toutes les tentes sont prises."><span class="ecran-plat a-allumer" style="display:block"><img src="../../images/projets/refuge-3-1200.webp" srcset="../../images/projets/refuge-3-800.webp 800w, ../../images/projets/refuge-3-1200.webp 1200w, ../../images/projets/refuge-3-2000.webp 2000w" sizes="(max-width: 900px) 92vw, 30vw" width="1600" height="1000" alt="Le camp au coucher du soleil, presque toutes les tentes sont prises." loading="lazy" decoding="async"></span></button><figcaption>Le soir, il reste peu de temps pour remplir les réserves.</figcaption></figure>
+  <figure><button type="button" data-loupe="../../images/projets/refuge-4-2000.webp" aria-label="Agrandir : Le camp la nuit, seul le feu éclaire."><span class="ecran-plat a-allumer" style="display:block"><img src="../../images/projets/refuge-4-1200.webp" srcset="../../images/projets/refuge-4-800.webp 800w, ../../images/projets/refuge-4-1200.webp 1200w, ../../images/projets/refuge-4-2000.webp 2000w" sizes="(max-width: 900px) 92vw, 30vw" width="1600" height="1000" alt="Le camp la nuit, seul le feu éclaire." loading="lazy" decoding="async"></span></button><figcaption>La nuit, il faut que le feu tienne jusqu’au matin.</figcaption></figure>
+</section>
+
+<a class="suivant" href="../bilad-al-sam/" style="--c:#7fc8dd">
+  <span>Projet suivant<b>Bilad al-Sam</b></span>
+  <span class="ecran-plat a-allumer"><img src="../../images/projets/bilad-1-1200.webp" srcset="../../images/projets/bilad-1-800.webp 800w, ../../images/projets/bilad-1-1200.webp 1200w, ../../images/projets/bilad-1-2000.webp 1536w" sizes="(max-width: 760px) 92vw, 560px" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="view-transition-name:image-bilad"></span>
+</a>
+</main>
+
+<footer class="pied">
+  <p>Ilyes Brahim, 2026</p>
+  <ul>
+    <li><a href="https://github.com/IlyesBrhm" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/ilyes-brahim-6b3693303/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="mailto:ilyesb2006@gmail.com">ilyesb2006@gmail.com</a></li>
+    <li><a href="tel:+33651750313">06 51 75 03 13</a></li>
+  </ul>
+</footer>
+</body>
+</html>

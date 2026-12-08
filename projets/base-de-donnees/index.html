@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Base de données relationnelle, projet d’Ilyes Brahim</title>
+<meta name="description" content="Partir d&#39;un besoin, le modéliser, puis l&#39;interroger : du schéma conceptuel aux requêtes optimisées.">
+<meta name="theme-color" content="#131110">
+<link rel="canonical" href="https://ilyesbrhm.github.io/projets/base-de-donnees/">
+<link rel="alternate" hreflang="fr" href="https://ilyesbrhm.github.io/projets/base-de-donnees/">
+<link rel="alternate" hreflang="en" href="https://ilyesbrhm.github.io/en/projects/relational-database/">
+<link rel="alternate" hreflang="x-default" href="https://ilyesbrhm.github.io/projets/base-de-donnees/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Base de données relationnelle, projet d&#39;Ilyes Brahim">
+<meta property="og:description" content="Partir d&#39;un besoin, le modéliser, puis l&#39;interroger : du schéma conceptuel aux requêtes optimisées.">
+<meta property="og:url" content="https://ilyesbrhm.github.io/projets/base-de-donnees/">
+<meta property="og:image" content="https://ilyesbrhm.github.io/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le bureau d&#39;Ilyes Brahim : son nom en relief au mur, un écran, un PC et un calendrier de mars 2027.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../images/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&amp;display=swap">
+<link rel="stylesheet" href="../../style.css">
+<script>
+document.documentElement.classList.add("js");
+var REPERES = "main :is(section, article, h1, h2, h3, p, li, figure, dt, dd, pre)";
+function reprendre() {
+  try {
+    var p = sessionStorage.getItem("place"), x = p && document.querySelectorAll(REPERES)[p.split(",")[0]]; if (!x) return;
+    sessionStorage.removeItem("place"); scrollBy(0, x.getBoundingClientRect().top - p.split(",")[1]);
+  } catch (x) {}
+}
+addEventListener("pagereveal", function (ev) {
+  reprendre();
+  try {
+    var z = sessionStorage.getItem("zoom"), s = document.documentElement.style; sessionStorage.removeItem("zoom");
+    if (!z || !ev.viewTransition) return;
+    z = z.split(","); s.setProperty("--ox", z[0] + "px"); s.setProperty("--oy", z[1] + "px"); s.setProperty("--zoom", z[2]);
+    ev.viewTransition.finished.then(function () { s.removeProperty("--zoom"); });
+  } catch (x) {}
+});
+</script>
+<script src="../../script.js" defer></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="signature" href="../../">Ilyes Brahim</a>
+  <nav aria-label="Pages du site">
+    <a href="../../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 21h8M8.500 21 5.300 12.300l5-5.600"/><path d="M12.700 4.200 9.900 7l2.600 6.700 7-7z"/><path d="M18.300 11.400a2.600 2.600 0 0 1-1.400 1.400"/></svg>Accueil</a>
+    <a href="../../projets/" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.800" y="4" width="18.400" height="12.200" rx="1.600"/><path d="M12 16.200V20M8 20.300h8"/></svg>Projets</a>
+    <a href="../../parcours/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.500 2.800h5v3.700h-5z"/><rect x="7" y="6.500" width="10" height="8.300" rx="1.300"/><path d="M10 9.500v2M12 9.500v2M14 9.500v2M12 14.800v2.700a3.500 3.500 0 0 1-3.500 3.500H4"/></svg>Parcours</a>
+    <a href="../../competences/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.800" y="3" width="14.400" height="18" rx="2"/><path d="M15.600 3v18M8.200 8h4M8.200 11.500h4"/></svg>Compétences</a>
+    <a href="../../contact/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.800" y="5" width="18.400" height="14" rx="2"/><path d="m3.600 6.800 8.400 6.400 8.400-6.400"/></svg>Contact</a>
+  </nav>
+  <div class="langues" role="group" aria-label="Langue">
+    <span lang="fr" title="Français" aria-current="true">FR</span>
+    <a href="../../en/projects/relational-database/" lang="en" hreflang="en" title="English" aria-label="English">EN</a>
+  </div>
+</header>
+
+<main id="contenu">
+<article class="projet" style="--c:#d9705a">
+  <div class="scene" id="scene">
+    <figure class="ecran-plat"><button type="button" data-loupe="../../images/projets/bdd-1-2000.webp" aria-label="Agrandir l'image"><img src="../../images/projets/bdd-1-1200.webp" srcset="../../images/projets/bdd-1-800.webp 800w, ../../images/projets/bdd-1-1200.webp 1200w, ../../images/projets/bdd-1-2000.webp 2000w" sizes="(max-width: 1000px) 94vw, min(66vw, 158svh)" width="1600" height="1000" alt="Illustration : trois tables de base de données posées sur un bureau, reliées par des câbles, avec leurs cardinalités." fetchpriority="high" decoding="async" style="view-transition-name:image-bdd"></button></figure>
+
+  </div>
+  <div>
+    <h1>Base de données relationnelle</h1>
+    <p class="sorte">Projet universitaire</p>
+    <p class="resume">Partir d’un besoin, le modéliser, puis l’interroger : du schéma conceptuel aux requêtes optimisées.</p>
+    <ul class="faits">
+      <li>Modélisation complète : MCD, MLD, MPD.</li>
+      <li>Requêtes SQL optimisées, avec index et transactions.</li>
+      <li>Intégrité référentielle.</li>
+      <li>Travail en équipe.</li>
+    </ul>
+    <dl>
+      <dt>Outils</dt><dd>SQL, Merise</dd>
+      <dt>Au BUT</dt><dd><a href="../../competences/#donnees">Gérer des données</a>, <a href="../../competences/#equipe">Collaborer en équipe</a></dd>
+    </dl>
+    <p class="note">L’image est une illustration.</p>
+  </div>
+</article>
+
+<a class="suivant" href="../depot-malade/" style="--c:#8fc98a">
+  <span>Projet suivant<b>Le dépôt malade</b></span>
+  <span class="ecran-plat a-allumer"><div class="terminal" aria-hidden="true" style="view-transition-name:image-salles"><pre><span class="gras">&gt; salles-api@0.4.2 test
+&gt; vitest run</span>
+
+ <span class="ok">✓</span> test/overlap.spec.ts (6 tests | 1 skipped)
+ <span class="ok">✓</span> test/price.spec.ts (4 tests)
+ <span class="ok">✓</span> test/store.spec.ts (5 tests)
+ <span class="ok">✓</span> test/availability.spec.ts (12 tests)
+ <span class="ok">✓</span> test/rooms-availability.spec.ts (7 tests)
+ <span class="ok">✓</span> test/bookings.spec.ts (5 tests)
+
+ Test Files  <span class="ok">6 passed</span> (6)
+      Tests  <span class="ok">38 passed</span> | 1 skipped (39)</pre></div></span>
+</a>
+</main>
+
+<footer class="pied">
+  <p>Ilyes Brahim, 2026</p>
+  <ul>
+    <li><a href="https://github.com/IlyesBrhm" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/ilyes-brahim-6b3693303/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="mailto:ilyesb2006@gmail.com">ilyesb2006@gmail.com</a></li>
+    <li><a href="tel:+33651750313">06 51 75 03 13</a></li>
+  </ul>
+</footer>
+</body>
+</html>

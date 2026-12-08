@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets d’Ilyes Brahim</title>
+<meta name="description" content="Jeux, sites et applications web : neuf projets d&#39;Ilyes Brahim, étudiant en BUT Informatique. Deux se jouent directement dans la page.">
+<meta name="theme-color" content="#131110">
+<link rel="canonical" href="https://ilyesbrhm.github.io/projets/">
+<link rel="alternate" hreflang="fr" href="https://ilyesbrhm.github.io/projets/">
+<link rel="alternate" hreflang="en" href="https://ilyesbrhm.github.io/en/projects/">
+<link rel="alternate" hreflang="x-default" href="https://ilyesbrhm.github.io/projets/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Projets d&#39;Ilyes Brahim">
+<meta property="og:description" content="Jeux, sites et applications web : neuf projets d&#39;Ilyes Brahim, étudiant en BUT Informatique. Deux se jouent directement dans la page.">
+<meta property="og:url" content="https://ilyesbrhm.github.io/projets/">
+<meta property="og:image" content="https://ilyesbrhm.github.io/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le bureau d&#39;Ilyes Brahim : son nom en relief au mur, un écran, un PC et un calendrier de mars 2027.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+<script>
+document.documentElement.classList.add("js");
+var REPERES = "main :is(section, article, h1, h2, h3, p, li, figure, dt, dd, pre)";
+function reprendre() {
+  try {
+    var p = sessionStorage.getItem("place"), x = p && document.querySelectorAll(REPERES)[p.split(",")[0]]; if (!x) return;
+    sessionStorage.removeItem("place"); scrollBy(0, x.getBoundingClientRect().top - p.split(",")[1]);
+  } catch (x) {}
+}
+addEventListener("pagereveal", function (ev) {
+  reprendre();
+  try {
+    var z = sessionStorage.getItem("zoom"), s = document.documentElement.style; sessionStorage.removeItem("zoom");
+    if (!z || !ev.viewTransition) return;
+    z = z.split(","); s.setProperty("--ox", z[0] + "px"); s.setProperty("--oy", z[1] + "px"); s.setProperty("--zoom", z[2]);
+    ev.viewTransition.finished.then(function () { s.removeProperty("--zoom"); });
+  } catch (x) {}
+});
+</script>
+<script src="../script.js" defer></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="signature" href="../">Ilyes Brahim</a>
+  <nav aria-label="Pages du site">
+    <a href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 21h8M8.500 21 5.300 12.300l5-5.600"/><path d="M12.700 4.200 9.900 7l2.600 6.700 7-7z"/><path d="M18.300 11.400a2.600 2.600 0 0 1-1.400 1.400"/></svg>Accueil</a>
+    <a href="../projets/" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.800" y="4" width="18.400" height="12.200" rx="1.600"/><path d="M12 16.200V20M8 20.300h8"/></svg>Projets</a>
+    <a href="../parcours/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.500 2.800h5v3.700h-5z"/><rect x="7" y="6.500" width="10" height="8.300" rx="1.300"/><path d="M10 9.500v2M12 9.500v2M14 9.500v2M12 14.800v2.700a3.500 3.500 0 0 1-3.500 3.500H4"/></svg>Parcours</a>
+    <a href="../competences/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.800" y="3" width="14.400" height="18" rx="2"/><path d="M15.600 3v18M8.200 8h4M8.200 11.500h4"/></svg>Compétences</a>
+    <a href="../contact/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.800" y="5" width="18.400" height="14" rx="2"/><path d="m3.600 6.800 8.400 6.400 8.400-6.400"/></svg>Contact</a>
+  </nav>
+  <div class="langues" role="group" aria-label="Langue">
+    <span lang="fr" title="Français" aria-current="true">FR</span>
+    <a href="../en/projects/" lang="en" hreflang="en" title="English" aria-label="English">EN</a>
+  </div>
+</header>
+
+<main id="contenu">
+<header class="tete">
+  <img style="--y:72%" src="../images/pages/projets-1920.webp" srcset="../images/pages/projets-1000.webp 1000w, ../images/pages/projets-1920.webp 1920w" sizes="(max-width: 640px) 220vw, 100vw" width="1920" height="800" alt="" fetchpriority="high">
+  <h1>Projets</h1>
+  <p>Neuf projets, d’un jeu 3D au site d’un garage. Les deux premiers se jouent ici, et les sites se visitent.</p>
+</header>
+
+<section class="liste" aria-label="Projets principaux">
+  <article class="fiche grande" style="--c:#ffa14a">
+    <figure class="ecran-plat a-allumer"><img src="../images/projets/refuge-1-1200.webp" srcset="../images/projets/refuge-1-800.webp 800w, ../images/projets/refuge-1-1200.webp 1200w, ../images/projets/refuge-1-2000.webp 2000w" sizes="(max-width: 1000px) 92vw, 62vw" width="1600" height="1000" alt="" fetchpriority="high" decoding="async" style="view-transition-name:image-refuge"></figure>
+    <div>
+      <h2><a href="dernier-refuge/">Dernier Refuge</a></h2>
+      <p class="sorte">Jeu 3D dans le navigateur, octobre 2026</p>
+      <p class="resume">On accueille des survivants, on coupe du bois et on garde le feu allumé jusqu’au matin. Le jeu tourne dans une page web, au clavier comme au doigt.</p>
+      <p class="techno">TypeScript, three.js, Vite, Vitest</p>
+      <p class="actions"><a class="touche claire" href="dernier-refuge/#jouer">Jouer</a></p>
+    </div>
+  </article>
+  <article class="fiche grande inverse" style="--c:#7fc8dd">
+    <figure class="ecran-plat a-allumer"><img src="../images/projets/bilad-1-1200.webp" srcset="../images/projets/bilad-1-800.webp 800w, ../images/projets/bilad-1-1200.webp 1200w, ../images/projets/bilad-1-2000.webp 1536w" sizes="(max-width: 1000px) 92vw, 62vw" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="view-transition-name:image-bilad"></figure>
+    <div>
+      <h2><a href="bilad-al-sam/">Bilad al-Sam</a></h2>
+      <p class="sorte">Jeu 2D façon Terraria, mai à octobre 2025</p>
+      <p class="resume">Un jeu de survie en 2D où l’on marche, saute, casse et pose des blocs. Écrit à trois, en Java, sans moteur de jeu.</p>
+      <p class="techno">Java, JavaFX, JUnit, MVC</p>
+      <p class="actions"><a class="touche claire" href="bilad-al-sam/#jouer">Jouer</a></p>
+    </div>
+  </article>
+  <article class="fiche" style="--c:#e9b44c">
+    <figure class="ecran-plat a-allumer"><img src="../images/projets/buvette-1-1200.webp" srcset="../images/projets/buvette-1-800.webp 800w, ../images/projets/buvette-1-1200.webp 1200w, ../images/projets/buvette-1-2000.webp 2000w" sizes="(max-width: 640px) 92vw, 45vw" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="view-transition-name:image-buvette"></figure>
+    <div>
+      <h2><a href="buvette-associative/">Buvette associative</a></h2>
+      <p class="sorte">Application web, novembre 2025 à janvier 2026</p>
+      <p class="resume">Tenir la buvette d’une association sans cahier ni calculatrice : comptes, achats au comptoir, stocks et inventaires.</p>
+      <p class="techno">PHP, JavaScript, SQL, MVC</p>
+    </div>
+  </article>
+  <article class="fiche" style="--c:#9a5cf0">
+    <figure class="ecran-plat a-allumer"><img src="../images/projets/astro-1-1200.webp" srcset="../images/projets/astro-1-800.webp 800w, ../images/projets/astro-1-1200.webp 1200w, ../images/projets/astro-1-2000.webp 1728w" sizes="(max-width: 640px) 92vw, 45vw" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="view-transition-name:image-astro"></figure>
+    <div>
+      <h2><a href="astro-fa/">Astro FA</a></h2>
+      <p class="sorte">Serveur de jeu FiveM, depuis janvier 2024</p>
+      <p class="resume">Un serveur que j’ai fondé et développé. J’y anime la communauté et je coordonne l’équipe de staff.</p>
+      <p class="techno">Lua, HTML, CSS</p>
+    </div>
+  </article>
+  <article class="fiche" style="--c:#4db457">
+    <figure class="ecran-plat a-allumer"><img src="../images/projets/saidi-1-1200.webp" srcset="../images/projets/saidi-1-800.webp 800w, ../images/projets/saidi-1-1200.webp 1200w, ../images/projets/saidi-1-2000.webp 2000w" sizes="(max-width: 640px) 92vw, 45vw" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="view-transition-name:image-saidi"></figure>
+    <div>
+      <h2><a href="saidi-auto/">SAIDI AUTO</a></h2>
+      <p class="sorte">Site d’un garage, décembre 2026</p>
+      <p class="resume">Le site d’un garage de Boissy-Saint-Léger : services, demande de devis et prise de rendez-vous.</p>
+      <p class="techno">HTML, CSS, JavaScript</p>
+      <p class="actions"><a class="touche claire" href="saidi-auto/#visiter">Naviguer sur le site</a></p>
+    </div>
+  </article>
+  <article class="fiche" style="--c:#d8a662">
+    <figure class="ecran-plat a-allumer"><img src="../images/projets/ultimate-1-1200.webp" srcset="../images/projets/ultimate-1-800.webp 800w, ../images/projets/ultimate-1-1200.webp 1200w, ../images/projets/ultimate-1-2000.webp 2000w" sizes="(max-width: 640px) 92vw, 45vw" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="view-transition-name:image-ultimate"></figure>
+    <div>
+      <h2><a href="ultimate-rp/">Ultimate RP</a></h2>
+      <p class="sorte">Site d’un serveur FiveM, depuis avril 2026</p>
+      <p class="resume">Le site officiel d’un serveur roleplay sur GTA V : règlements, recrutement, actualités et univers du serveur.</p>
+      <p class="techno">HTML, CSS, JavaScript, GSAP, Vercel</p>
+      <p class="actions"><a class="touche claire" href="https://ultimaterp.fr/" target="_blank" rel="noopener">Ouvrir ultimaterp.fr</a></p>
+    </div>
+  </article>
+</section>
+
+<section class="cours" aria-labelledby="t-cours">
+  <h2 id="t-cours">Travaux de cours</h2>
+  <div class="trio">
+  <article class="fiche" style="--c:#d9705a">
+    <figure class="ecran-plat a-allumer"><img src="../images/projets/bdd-1-1200.webp" srcset="../images/projets/bdd-1-800.webp 800w, ../images/projets/bdd-1-1200.webp 1200w, ../images/projets/bdd-1-2000.webp 2000w" sizes="(max-width: 760px) 92vw, 30vw" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="view-transition-name:image-bdd"></figure>
+    <div>
+      <h3><a href="base-de-donnees/">Base de données relationnelle</a></h3>
+      <p class="sorte">Projet universitaire</p>
+      <p class="resume">Partir d’un besoin, le modéliser, puis l’interroger : du schéma conceptuel aux requêtes optimisées.</p>
+    </div>
+  </article>
+  <article class="fiche" style="--c:#8fc98a">
+    <figure class="ecran-plat a-allumer"><div class="terminal" aria-hidden="true" style="view-transition-name:image-salles"><pre><span class="gras">&gt; salles-api@0.4.2 test
+&gt; vitest run</span>
+
+ <span class="ok">✓</span> test/overlap.spec.ts (6 tests | 1 skipped)
+ <span class="ok">✓</span> test/price.spec.ts (4 tests)
+ <span class="ok">✓</span> test/store.spec.ts (5 tests)
+ <span class="ok">✓</span> test/availability.spec.ts (12 tests)
+ <span class="ok">✓</span> test/rooms-availability.spec.ts (7 tests)
+ <span class="ok">✓</span> test/bookings.spec.ts (5 tests)
+
+ Test Files  <span class="ok">6 passed</span> (6)
+      Tests  <span class="ok">38 passed</span> | 1 skipped (39)</pre></div></figure>
+    <div>
+      <h3><a href="depot-malade/">Le dépôt malade</a></h3>
+      <p class="sorte">TP d’audit de code, octobre 2026</p>
+      <p class="resume">Une API de réservation de salles qui a l’air de marcher. J’y ai relevé 24 problèmes, avec une preuve pour chacun.</p>
+    </div>
+  </article>
+  <article class="fiche" style="--c:#7ea6d8">
+    <figure class="ecran-plat a-allumer"><div class="terminal" aria-hidden="true" style="view-transition-name:image-mcp"><pre><span class="gras">Mission M3, sans le guide</span>
+$ create_loan {"member_id": "MB-214",
+               "book_id": "BK-1042"}
+<span class="non">{"ok": false, "error": "missing field"}</span>
+
+<span class="gras">Mission M3, avec le guide</span>
+$ create_loan {"member_id": "MB-214",
+               "book_id": "BK-1042",
+               "desk_code": "A1"}
+<span class="ok">Emprunt créé : LN-5143</span>
+$ list_loans {"member_id": "MB-214"}
+LN-5036, LN-5132, LN-5143</pre></div></figure>
+    <div>
+      <h3><a href="api-sans-mode-d-emploi/">L’API sans mode d’emploi</a></h3>
+      <p class="sorte">TP sur les agents IA, octobre 2026</p>
+      <p class="resume">Brancher un agent IA sur le serveur d’une bibliothèque, trouver les pièges de l’API, puis écrire le guide qui lui fait réussir ses missions.</p>
+    </div>
+  </article>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <p>Ilyes Brahim, 2026</p>
+  <ul>
+    <li><a href="https://github.com/IlyesBrhm" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/ilyes-brahim-6b3693303/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="mailto:ilyesb2006@gmail.com">ilyesb2006@gmail.com</a></li>
+    <li><a href="tel:+33651750313">06 51 75 03 13</a></li>
+  </ul>
+</footer>
+</body>
+</html>

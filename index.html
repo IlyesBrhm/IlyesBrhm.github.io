@@ -1,811 +1,155 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio - Ilyes BRAHIM</title>
-
-  <!-- Favicon -->
-  <link rel="icon" href="./assets/images/logonv.png" type="image/png">
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="./style.css">
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilyes Brahim, étudiant en BUT Informatique</title>
+<meta name="description" content="Ilyes Brahim, étudiant en 3e année de BUT Informatique à l&#39;IUT de Montreuil. Je cherche un stage de 14 semaines à partir du 8 mars 2027.">
+<meta name="theme-color" content="#131110">
+<link rel="canonical" href="https://ilyesbrhm.github.io/">
+<link rel="alternate" hreflang="fr" href="https://ilyesbrhm.github.io/">
+<link rel="alternate" hreflang="en" href="https://ilyesbrhm.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://ilyesbrhm.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Ilyes Brahim, étudiant en BUT Informatique">
+<meta property="og:description" content="Ilyes Brahim, étudiant en 3e année de BUT Informatique à l&#39;IUT de Montreuil. Je cherche un stage de 14 semaines à partir du 8 mars 2027.">
+<meta property="og:url" content="https://ilyesbrhm.github.io/">
+<meta property="og:image" content="https://ilyesbrhm.github.io/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le bureau d&#39;Ilyes Brahim : son nom en relief au mur, un écran, un PC et un calendrier de mars 2027.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+try { if (localStorage.getItem("langue") === "en" && document.referrer.indexOf(location.origin + "/") !== 0) { document.documentElement.style.visibility = "hidden"; location.replace("en/"); } } catch (x) {}
+document.documentElement.classList.add("js");
+var REPERES = "main :is(section, article, h1, h2, h3, p, li, figure, dt, dd, pre)";
+function reprendre() {
+  try {
+    var p = sessionStorage.getItem("place"), x = p && document.querySelectorAll(REPERES)[p.split(",")[0]]; if (!x) return;
+    sessionStorage.removeItem("place"); scrollBy(0, x.getBoundingClientRect().top - p.split(",")[1]);
+  } catch (x) {}
+}
+addEventListener("pagereveal", function (ev) {
+  reprendre();
+  try {
+    var z = sessionStorage.getItem("zoom"), s = document.documentElement.style; sessionStorage.removeItem("zoom");
+    if (!z || !ev.viewTransition) return;
+    z = z.split(","); s.setProperty("--ox", z[0] + "px"); s.setProperty("--oy", z[1] + "px"); s.setProperty("--zoom", z[2]);
+    ev.viewTransition.finished.then(function () { s.removeProperty("--zoom"); });
+  } catch (x) {}
+});
+try { if (!sessionStorage.getItem("vu") && !matchMedia("(prefers-reduced-motion: reduce)").matches) { document.documentElement.classList.add("intro"); sessionStorage.setItem("vu", "1"); } if (sessionStorage.getItem("lampe") === "0") document.documentElement.classList.add("eteinte"); } catch (x) {}
+</script>
+<script src="script.js" defer></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}}]},"eagerness":"moderate"}]}</script>
 </head>
-
 <body>
-
-  <!-- MAIN -->
-  <main>
-
-    <!-- SIDEBAR -->
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/logonv.png" alt="Votre Nom" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Votre Nom">Ilyes BRAHIM</h1>
-          <p class="title">Étudiant en  BUT Informatique</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Afficher les Contacts</span>
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-              <a href="ilyesb2006@gmail.com" class="contact-link">ilyesb2006@gmail.com</a>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Téléphone</p>
-              <a href="tel:+33651750313" class="contact-link">+33 6 51 75 03 13</a>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Date de naissance</p>
-              <time datetime="2006-11-02">2 Nov. 2006</time>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title">Localisation</p>
-              <address>Paris, France</address>
-            </div>
-          </li>
-          <li class="contact-item">
-          <div class="icon-box">
-            <ion-icon name="car-outline"></ion-icon>
-          </div>
-          <div class="contact-info">
-            <p class="contact-title">Permis</p>
-            <span class="contact-link">Permis B</span>
-          </div>
-        </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/ilyes-brahim-6b3693303/" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://github.com/IlyesBrhm" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-    <!-- MAIN CONTENT -->
-    <div class="main-content">
-
-      <!-- NAVBAR -->
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link active" data-nav-link>À propos</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>CV</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Projets</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Compétences</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-      <!-- ABOUT -->
-      <article class="about active" data-page="à propos">
-
-        <header>
-          <h2 class="h2 article-title">À propos de moi</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            Passionné par le développement logiciel et curieux de nature, je suis actuellement étudiant en BUT Informatique. Motivé à découvrir davantage l’environnement professionnel, 
-            je cherche à mettre mes compétences en pratique au sein d’une équipe dynamique, tout en apprenant aux côtés de professionnels expérimentés.
-          </p>
-
-          <p>
-            En parallèle de mes études, je m’intéresse à tout ce qui touche à la technologie, et j’aime explorer de nouvelles idées au fil de mes projets. 
-            En dehors de l’informatique, le sport et les voyages occupent une place importante dans ma vie : ils m’aident à rester équilibré, motivé et ouvert sur le monde.
-          </p>
-          <p>
-            Toujours en quête de nouveaux défis, j’aborde chaque projet avec sérieux, enthousiasme et l’envie constante de progresser.
-          </p>
-
-        </section>
-
-
-        <!-- TESTIMONIALS -->
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Centres d'intérêt</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/voyage.png" alt="Les voyages" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Les voyages</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Voyager me permet de découvrir de nouvelles cultures, d’élargir ma vision du monde et de sortir de ma zone de confort. 
-                    Chaque destination est une source d’inspiration qui nourrit ma curiosité, mon ouverture d’esprit et ma créativité.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/sport.png" alt="Le sport" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Le sport</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Le sport occupe une place importante dans ma vie : il m’aide à rester discipliné, motivé et en pleine forme. 
-                    Il m’apprend aussi la persévérance et le dépassement de soi, des qualités que j’essaie d’appliquer dans mes projets personnels et professionnels.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/info.png" alt="L’informatique" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>L’informatique</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    L’informatique est bien plus qu’un domaine d’études pour moi : c’est une passion. J’aime apprendre de nouvelles technologies, comprendre le fonctionnement des systèmes et développer des solutions utiles. 
-                    C’est un domaine en constante évolution qui m’encourage à progresser chaque jour.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-        <!-- TESTIMONIALS MODAL -->
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel Lewis" width="80" data-modal-img>
-              </figure>
-            </div>
-
-            <div class="modal-content">
-              <h4 class="h3 modal-title" data-modal-title>Daniel Lewis</h4>
-              <time datetime="2024-06-14">14 Juin, 2024</time>
-              <div data-modal-text>
-                <p>
-                  Excellent travail ! La communication était fluide et le résultat final dépassait mes attentes. 
-                  Je recommande vivement ses services.
-                </p>
-              </div>
-            </div>
-
-          </section>
-
-        </div>
-
-        <!-- CLIENTS -->
-
-
-      </article>
-
-      <!-- CV -->
-      <article class="resume" data-page="cv">
-
-        <header>
-          <h2 class="h2 article-title">CV</h2>
-        </header>
-
-        <!-- Bouton CV -->
-        <div class="cv-box">
-          <a href="https://ilyesbrhm.github.io/assets/images/CV-Ilyes-BRAHIM.pdf" download class="cv-link">
-            <ion-icon name="download-outline"></ion-icon>
-            <span>Télécharger mon CV</span>
-          </a>
-        </div>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-            <h3 class="h3">Formation</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Bachelor Universitaire de Technologie (BUT) Informatique</h4>
-              <span>Sept. 2024 — Présent</span>
-              <p class="timeline-text">
-                IUT de Montreuil, Université Paris 8
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Baccalauréat Technologique ST12D</h4>
-              <span>Juin 2024</span>
-              <p class="timeline-text">
-                Lycée Perrins B
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Brevet d’Aptitude aux Fonctions d’Animateur (BAFA)</h4>
-              <span>Avril 2025</span>
-              <p class="timeline-text">
-                Formation générale validée
-              </p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <div class="title-wrapper">
-          <div class="icon-box">
-            <ion-icon name="briefcase-outline"></ion-icon>
-          </div>
-          <h3 class="h3">Expérience</h3>
-        </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Technicien de déménagement informatique</h4>
-              <span>Nov. 2022 — Présent</span>
-              <p class="timeline-text">
-                Horizon Moov - Déconnexion/Reconnexion de postes, transfert de serveurs, câblage réseau.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Animateur</h4>
-              <span>Juillet 2025</span>
-              <p class="timeline-text">
-                Maisons pour tous "Bertholot", Villeneuve-Saint-Georges
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Journée portes ouvertes en entreprise</h4>
-              <span>Avril 2024</span>
-              <p class="timeline-text">
-                FREE (Siège), Paris
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Animateur</h4>
-              <span>Juillet 2024</span>
-              <p class="timeline-text">
-                Centre de loisirs “Louise Michel”, Crosne
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Stage en entreprise</h4>
-              <span>Janvier 2021</span>
-              <p class="timeline-text">
-                Hayet Sols, Villeneuve-Saint-Georges
-              </p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-          <h3 class="h3 skills-title">Compétences</h3>
-
-          <p class="skills-text">
-            Voici un aperçu de mes compétences techniques principales et des outils que j’utilise régulièrement.
-          </p>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Langages</h5>
-                <data value="90">90%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%"></div>
-              </div>
-              <p class="timeline-text">Lua, CSS, PHP, HTML, Java, C</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Technologies</h5>
-                <data value="85">85%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%"></div>
-              </div>
-              <p class="timeline-text">MVC, Design Patterns, Git, PostgreSQL</p>
-            </li>
-
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Environnements de développement</h5>
-                <data value="75">80%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%"></div>
-              </div>
-              <p class="timeline-text">IntelliJ IDEA, Visual Studio Code</p>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Frameworks</h5>
-                <data value="80">75%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 75%"></div>
-              </div>
-              <p class="timeline-text">JUnit, JavaFX</p>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-      <!-- COMPETENCES -->
-      <article class="competences" data-page="compétences">
-
-        <header>
-          <h2 class="h2 article-title">Compétences</h2>
-        </header>
-
-        <section class="competences-intro">
-          <p>
-            Ce portfolio propose une <strong>double lecture</strong> de ma troisième année de BUT Informatique :
-            une lecture par les <strong>compétences</strong> (ci-dessous, avec les projets qui les mobilisent) et
-            une lecture par les <strong>projets</strong> (page « Projets », avec les compétences que chacun mobilise).
-            Chaque compétence du référentiel national a été reformulée de façon plus concrète, en regroupant les
-            outils et savoir-faire réellement mis en œuvre dans mes SAÉ.
-          </p>
-        </section>
-
-        <section class="competences-list">
-
-          <ul class="competence-card-list">
-
-            <li class="competence-card content-card">
-              <div class="title-wrapper">
-                <div class="icon-box">
-                  <ion-icon name="server-outline"></ion-icon>
-                </div>
-                <h3 class="h3">Gérer des données de l'information</h3>
-              </div>
-
-              <p class="competence-text">
-                Concevoir, interroger et sécuriser une base de données, de la modélisation à l'exploitation des données.
-              </p>
-
-              <ul class="competence-sub-list">
-                <li>Modéliser une base de données relationnelle (MCD, MLD, MPD)</li>
-                <li>Interroger et mettre à jour une base de données (SQL)</li>
-                <li>Assurer l'intégrité, la sécurité et l'optimisation des données</li>
-              </ul>
-
-              <div class="competence-projects">
-                <span class="competence-projects-label">Projets mobilisés</span>
-                <ul>
-                  <li><a href="#projet-buvette" data-goto-project>Plateforme de gestion de buvette associative</a></li>
-                  <li><a href="#projet-bdd" data-goto-project>Création d'une base de données relationnelle</a></li>
-                </ul>
-              </div>
-            </li>
-
-            <li class="competence-card content-card">
-              <div class="title-wrapper">
-                <div class="icon-box">
-                  <ion-icon name="git-branch-outline"></ion-icon>
-                </div>
-                <h3 class="h3">Conduire un projet</h3>
-              </div>
-
-              <p class="competence-text">
-                Identifier les besoins d'un client, structurer un cycle de développement et suivre un projet informatique
-                jusqu'à sa réalisation.
-              </p>
-
-              <ul class="competence-sub-list">
-                <li>Appréhender un besoin client et rédiger un cahier des charges</li>
-                <li>Identifier les phases d'un cycle de développement (MVC, architecture)</li>
-                <li>Mettre en place et suivre une démarche de gestion de projet</li>
-              </ul>
-
-              <div class="competence-projects">
-                <span class="competence-projects-label">Projets mobilisés</span>
-                <ul>
-                  <li><a href="#projet-buvette" data-goto-project>Plateforme de gestion de buvette associative</a></li>
-                  <li><a href="#projet-jeu2d" data-goto-project>Création d'un jeu 2D (Terraria Like)</a></li>
-                </ul>
-              </div>
-            </li>
-
-            <li class="competence-card content-card">
-              <div class="title-wrapper">
-                <div class="icon-box">
-                  <ion-icon name="people-outline"></ion-icon>
-                </div>
-                <h3 class="h3">Collaborer au sein d'une équipe informatique</h3>
-              </div>
-
-              <p class="competence-text">
-                Travailler, communiquer et coordonner une équipe autour d'un projet ou d'une communauté informatique.
-              </p>
-
-              <ul class="competence-sub-list">
-                <li>Travailler en équipe avec des outils collaboratifs (Git, IDE partagé)</li>
-                <li>Coordonner et animer une équipe (staff, communauté)</li>
-                <li>Rendre compte de son activité professionnelle</li>
-              </ul>
-
-              <div class="competence-projects">
-                <span class="competence-projects-label">Projets mobilisés</span>
-                <ul>
-                  <li><a href="#projet-jeu2d" data-goto-project>Création d'un jeu 2D (Terraria Like)</a></li>
-                  <li><a href="#projet-astro" data-goto-project>ASTRO FA - Serveur FiveM</a></li>
-                  <li><a href="#projet-bdd" data-goto-project>Création d'une base de données relationnelle</a></li>
-                </ul>
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-        <section class="cross-table-section">
-
-          <h3 class="h3 cross-table-title">Tableau croisé compétences / projets</h3>
-
-          <div class="cross-table-wrapper has-scrollbar">
-            <table class="cross-table">
-              <thead>
-                <tr>
-                  <th>Projet</th>
-                  <th>Gérer des données</th>
-                  <th>Conduire un projet</th>
-                  <th>Collaborer en équipe</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Buvette associative</td>
-                  <td class="check">✓</td>
-                  <td class="check">✓</td>
-                  <td></td>
-                </tr>
-                <tr>
-                  <td>Jeu 2D (Terraria Like)</td>
-                  <td></td>
-                  <td class="check">✓</td>
-                  <td class="check">✓</td>
-                </tr>
-                <tr>
-                  <td>ASTRO FA - Serveur FiveM</td>
-                  <td></td>
-                  <td></td>
-                  <td class="check">✓</td>
-                </tr>
-                <tr>
-                  <td>Base de données relationnelle</td>
-                  <td class="check">✓</td>
-                  <td></td>
-                  <td class="check">✓</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-        </section>
-
-      </article>
-
-
-      <!-- BLOG -->
-      <article class="projects" data-page="projets">
-        <header>
-          <h2 class="h2 article-title">Projets</h2>
-        </header> 
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item" id="projet-buvette">
-              <a href="#">
-            
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/buvette.png" alt="Plateforme de gestion de buvette associative" loading="lazy">
-                </figure>
-            
-                <div class="blog-content">
-            
-                  <div class="blog-meta">
-                    <p class="blog-category">Dev. Web</p>
-                    <span class="dot"></span>
-                    <time datetime="2025-01">Novembre 2025 - Janvier 2026</time>
-                  </div>
-            
-                  <h3 class="h3 blog-item-title">Plateforme de gestion de buvette associative</h3>
-            
-                  <p class="blog-text">
-                    Ce projet consistait à développer une application web permettant de gérer une buvette associative :
-                    comptes utilisateurs, achats au comptoir, gestion des stocks et inventaires.
-                    L’application différencie plusieurs rôles (client, barman, administrateur) et repose sur une base
-                    de données relationnelle, avec un développement en PHP, JavaScript et une interface responsive.
-                  </p>
-
-                  <ul class="competence-tags">
-                    <li class="competence-tag">Gérer des données de l'information</li>
-                    <li class="competence-tag">Conduire un projet</li>
-                  </ul>
-            
-                </div>
-            
-              </a>
-            </li>
-
-
-            <li class="blog-post-item" id="projet-jeu2d">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/imgbas.webp" alt="En cours" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Development</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-03-15">Mai 2024 - Octobre 2025</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Création d'un jeux en 2D (Terraria Like)</h3>
-
-                  <p class="blog-text">
-                    Ce projet consistait à développer un jeu 2D en respectant l’architecture MVC, avec gestion des mouvements, collisions et génération d’objets.
-                    Il a intégré des algorithmes optimisés, des tests unitaires (JUnit), l’utilisation de Git et une collaboration en trinôme sous IntelliJ IDEA.
-                  </p>
-
-                  <ul class="competence-tags">
-                    <li class="competence-tag">Conduire un projet</li>
-                    <li class="competence-tag">Collaborer en équipe</li>
-                  </ul>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item" id="projet-astro">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/astro.png" alt="Guide complet de React Hooks" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Fondateur</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-02-28">Janvier, 2024 - Maintenant </time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">ASTRO FA - Serveur FiveM</h3>
-
-                  <p class="blog-text">
-                    J’ai fondé et développé le serveur FiveM Astro FA, en programmant avec Lua, HTML et CSS. 
-                    Cette expérience m’a permis de gérer une communauté active et de coordonner une équipe de staff.
-                  </p>
-
-                  <ul class="competence-tags">
-                    <li class="competence-tag">Collaborer en équipe</li>
-                  </ul>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item" id="projet-bdd">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/database.png" alt="L'importance de l'accessibilité web" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Base De Donnée</p>
-                    <span class="dot"></span>
-                    <time datetime="2024-01-20">Janvier 2024 </time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Création d’une base de données relationnelle</h3>
-
-                  <p class="blog-text">
-                    Ce projet a consisté à modéliser une base de données complète (MCD, MLD, MPD) et à rédiger des requêtes SQL optimisées, incluant indexation et transactions. 
-                    Il a été réalisé en équipe, avec une attention particulière à l’intégrité référentielle et à la communication collaborative.
-                  </p>
-
-                  <ul class="competence-tags">
-                    <li class="competence-tag">Gérer des données de l'information</li>
-                    <li class="competence-tag">Collaborer en équipe</li>
-                  </ul>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-      <!-- CONTACT -->
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Formulaire de Contact</h3>
-
-          <form action="https://formspree.io/f/xpwvlrjp" method="POST" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Nom complet" required data-form-input>
-              <input type="email" name="email" class="form-input" placeholder="Adresse email" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Votre message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Envoyer le message</span>
-            </button>
-
-          </form>
-
-        </section>
-
-      </article>
-
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <nav aria-label="Pages du site">
+    <a href="./" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 21h8M8.500 21 5.300 12.300l5-5.600"/><path d="M12.700 4.200 9.900 7l2.600 6.700 7-7z"/><path d="M18.300 11.400a2.600 2.600 0 0 1-1.400 1.400"/></svg>Accueil</a>
+    <a href="projets/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.800" y="4" width="18.400" height="12.200" rx="1.600"/><path d="M12 16.200V20M8 20.300h8"/></svg>Projets</a>
+    <a href="parcours/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.500 2.800h5v3.700h-5z"/><rect x="7" y="6.500" width="10" height="8.300" rx="1.300"/><path d="M10 9.500v2M12 9.500v2M14 9.500v2M12 14.800v2.700a3.500 3.500 0 0 1-3.500 3.500H4"/></svg>Parcours</a>
+    <a href="competences/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.800" y="3" width="14.400" height="18" rx="2"/><path d="M15.600 3v18M8.200 8h4M8.200 11.500h4"/></svg>Compétences</a>
+    <a href="contact/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.800" y="5" width="18.400" height="14" rx="2"/><path d="m3.600 6.800 8.400 6.400 8.400-6.400"/></svg>Contact</a>
+  </nav>
+  <div class="langues" role="group" aria-label="Langue">
+    <span lang="fr" title="Français" aria-current="true">FR</span>
+    <a href="en/" lang="en" hreflang="en" title="English" aria-label="English">EN</a>
+  </div>
+</header>
+
+<main class="accueil" id="contenu">
+  <h1 class="sr">Ilyes Brahim</h1>
+
+  <div class="bureau" id="bureau">
+    <picture>
+      <source media="(max-width: 599px)" srcset="images/bureau/telephone.webp" width="1080" height="2189">
+      <img src="images/bureau/bureau-2530.webp" srcset="images/bureau/bureau-1600.webp 1600w, images/bureau/bureau-2530.webp 2530w" sizes="(min-width: 1120px) and (min-height: 560px) min(121vw, 219svh), 100vw" width="2530" height="1188" alt="Mon bureau le soir : mon nom en relief sur le mur, une lampe, un écran, un PC, un switch réseau, des cahiers de cours et un calendrier de mars 2027." fetchpriority="high">
+    </picture>
+    <picture>
+      <source media="(max-width: 599px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+      <img class="lumiere" src="images/bureau/lampe-2530.webp" srcset="images/bureau/lampe-1600.webp 1600w, images/bureau/lampe-2530.webp 2530w" sizes="(min-width: 1120px) and (min-height: 560px) min(121vw, 219svh), 100vw" alt="">
+    </picture>
+    <img class="reflet vu" data-projet="bilad" src="images/bureau/ecran-bilad.webp" alt="" loading="lazy">
+    <img class="reflet" data-projet="refuge" data-src="images/bureau/ecran-refuge.webp" alt="">
+    <img class="reflet" data-projet="buvette" data-src="images/bureau/ecran-buvette.webp" alt="">
+    <img class="reflet" data-projet="astro" data-src="images/bureau/ecran-astro.webp" alt="">
+    <img class="reflet" data-projet="saidi" data-src="images/bureau/ecran-saidi.webp" alt="">
+    <img class="reflet" data-projet="ultimate" data-src="images/bureau/ecran-ultimate.webp" alt="">
+    <a class="ecran" href="projets/bilad-al-sam/" aria-label="Voir le projet affiché à l'écran" style="--tx:10.256%;--ty:50.561%;--tl:76.785%;--th:23.675%">
+      <img class="vu" data-projet="bilad" data-lien="projets/bilad-al-sam/" src="images/projets/bilad-1-800.webp" alt="" width="800" height="500">
+      <img data-projet="refuge" data-lien="projets/dernier-refuge/" data-src="images/projets/refuge-1-800.webp" alt="" width="800" height="500">
+      <img data-projet="buvette" data-lien="projets/buvette-associative/" data-src="images/projets/buvette-1-800.webp" alt="" width="800" height="500">
+      <img data-projet="astro" data-lien="projets/astro-fa/" data-src="images/projets/astro-1-800.webp" alt="" width="800" height="500">
+      <img data-projet="saidi" data-lien="projets/saidi-auto/" data-src="images/projets/saidi-1-800.webp" alt="" width="800" height="500">
+      <img data-projet="ultimate" data-lien="projets/ultimate-rp/" data-src="images/projets/ultimate-1-800.webp" alt="" width="800" height="500">
+    </a>
+    <div class="dock" role="group" aria-label="Projets">
+      <a href="projets/dernier-refuge/" aria-label="Dernier Refuge" data-montre="refuge" data-phrase="Un jeu 3D dans le navigateur : on accueille des survivants et on garde le feu allumé."><img src="images/icones/refuge.webp" width="128" height="128" alt="" loading="lazy"></a>
+      <a href="projets/bilad-al-sam/" aria-label="Bilad al-Sam" data-montre="bilad" data-phrase="Un jeu 2D façon Terraria, fait à trois en Java. On peut y jouer dans la page."><img src="images/icones/bilad.webp" width="128" height="128" alt="" loading="lazy"></a>
+      <a href="projets/buvette-associative/" aria-label="Buvette associative" data-montre="buvette" data-phrase="Une application pour tenir la buvette d’une association, des comptes aux stocks."><img src="images/icones/buvette.webp" width="128" height="128" alt="" loading="lazy"></a>
+      <a href="projets/astro-fa/" aria-label="Astro FA" data-montre="astro" data-phrase="Un serveur FiveM que j’ai fondé et développé, et dont j’anime la communauté."><img src="images/icones/astro.webp" width="128" height="128" alt="" loading="lazy"></a>
+      <a href="projets/saidi-auto/" aria-label="SAIDI AUTO" data-montre="saidi" data-phrase="Le site d’un garage de Boissy-Saint-Léger, avec devis et prise de rendez-vous."><img src="images/icones/saidi.webp" width="128" height="128" alt="" loading="lazy"></a>
+      <a href="projets/ultimate-rp/" aria-label="Ultimate RP" data-montre="ultimate" data-phrase="Le site d’un serveur GTA V sous FiveM : règlements, recrutement et univers du serveur."><img src="images/icones/ultimate.webp" width="128" height="128" alt="" loading="lazy"></a>
     </div>
+    <button class="interrupteur" id="interrupteur" type="button" aria-pressed="true" aria-label="Lampe" style="--x:29.00%;--y:17.40%;--l:8.00%;--h:49.00%"></button>
+  </div>
 
-  </main>
+  <div class="mot">
+    <p>Étudiant en 3<sup>e</sup> année de BUT Informatique à l’IUT de Montreuil. Je cherche un stage de 14 semaines à partir du 8 mars 2027.</p>
+    <p class="actions"><a class="touche claire" href="projets/">Voir les projets</a><a class="touche" href="cv/CV_BRAHIM_Ilyes_FR.pdf" target="_blank" rel="noopener">Mon CV</a></p>
+  </div>
 
-  <!-- Custom JS -->
-  <script src="./script.js"></script>
+  <ul class="objets" id="objets">
+    <li style="--x:15.47%;--y:67.89%;--l:9.40%;--h:13.84%">
+      <a href="competences/"><img class="plan" style="--p:84%;--t:-48%" src="images/pages/competences-1000.webp" width="1000" height="417" alt="" loading="lazy"><img class="lueur" src="images/bureau/lueur-carnets.webp" style="left:15%;top:67%;width:12.2%;height:16%" alt="" loading="lazy"><span class="texte"><b>BUT Informatique</b> <span>Je suis en 3<sup>e</sup> année, à l’IUT de Montreuil.</span> <u>Voir les compétences</u></span></a>
+    </li>
+    <li data-montre="refuge" style="--x:69.30%;--y:31.80%;--l:10.70%;--h:33.40%">
+      <a href="projets/"><img class="plan" style="--p:88%;--t:-35%" src="images/pages/projets-1000.webp" width="1000" height="417" alt="" loading="lazy"><img class="lueur" src="images/bureau/lueur-tour.webp" style="left:66.4%;top:26%;width:14%;height:51%" alt="" loading="lazy"><img class="lueur" src="images/bureau/lueur-clavier.webp" style="left:40%;top:70.5%;width:15.2%;height:12%" alt="" loading="lazy"><span class="texte"><b>Mon PC</b> <span>J’y code des jeux et des applications web. Neuf projets sont à voir ici.</span> <u>Voir les projets</u></span></a>
+    </li>
+    <li data-montre="bilad" style="--x:23.92%;--y:68.94%;--l:6.63%;--h:14.58%">
+      <a href="projets/bilad-al-sam/"><img class="plan" style="--p:73%;--t:-37%" src="images/pages/blocs-1000.webp" width="1000" height="417" alt="" loading="lazy"><img class="lueur" src="images/bureau/lueur-blocs.webp" style="left:23.6%;top:68%;width:7.4%;height:17%" alt="" loading="lazy"><span class="texte"><b>Bilad al-Sam</b> <span>Un jeu 2D façon Terraria, fait à trois en Java. On peut y jouer dans la page.</span> <u>Voir le jeu</u></span></a>
+    </li>
+    <li class="simple" data-montre="buvette" style="--x:65.20%;--y:59.20%;--l:5.13%;--h:17.30%">
+      <a href="projets/buvette-associative/"><img class="lueur" src="images/bureau/lueur-gobelet.webp" style="left:64.8%;top:58%;width:6%;height:19.5%" alt="" loading="lazy"><span class="texte"><b>Buvette associative</b> <span>Une application pour tenir la buvette d’une association, des comptes aux stocks.</span> <u>Voir le projet</u></span></a>
+    </li>
+    <li style="--x:10.10%;--y:62.20%;--l:9.70%;--h:8.60%">
+      <a href="parcours/"><img class="plan" style="--p:84%;--t:-54%" src="images/pages/parcours-1000.webp" width="1000" height="417" alt="" loading="lazy"><img class="lueur" src="images/bureau/lueur-switch.webp" style="left:0%;top:61%;width:21%;height:18%" alt="" loading="lazy"><span class="texte"><b>Horizon Moov</b> <span>Depuis novembre 2022, je débranche, déplace et rebranche des serveurs et des postes de travail.</span> <u>Voir le parcours</u></span></a>
+    </li>
+    <li class="simple double" style="--x:5.08%;--y:68.07%;--l:7.60%;--h:16.54%;--x2:68.86%;--y2:22.33%;--l2:7.24%;--h2:11.15%">
+      <a href="parcours/"><img class="lueur" src="images/bureau/lueur-haltere.webp" style="left:4.7%;top:67%;width:8.4%;height:18.5%" alt="" loading="lazy"><img class="lueur" src="images/bureau/lueur-avion.webp" style="left:68.6%;top:21.5%;width:7.8%;height:12%" alt="" loading="lazy"><span class="texte"><b>Sport et voyages</b> <span>Ce que je fais quand l’ordinateur est éteint.</span> <u>Voir le parcours</u></span></a>
+    </li>
+    <li style="--x:73.09%;--y:64.03%;--l:9.38%;--h:19.21%">
+      <a href="contact/"><img class="plan" style="--p:82%;--t:-27%" src="images/pages/contact-1000.webp" width="1000" height="417" alt="" loading="lazy"><img class="lueur" src="images/bureau/lueur-calendrier.webp" style="left:72.8%;top:63.5%;width:10%;height:21%" alt="" loading="lazy"><span class="texte"><b>Mars 2027</b> <span>Je cherche un stage de 14 semaines, du 8 mars au 11 juin.</span> <u>Me contacter</u></span></a>
+    </li>
+    <li class="simple" data-hors style="--x:68.31%;--y:75.23%;--l:4.80%;--h:9.40%">
+      <a href="contact/"><img class="lueur" src="images/bureau/lueur-telephone.webp" style="left:68%;top:74.6%;width:5.4%;height:10.6%" alt="" loading="lazy"><span class="texte"><b>Me joindre</b> <span>Au 06 51 75 03 13, par e-mail ou sur LinkedIn.</span> <u>Voir les contacts</u></span></a>
+    </li>
+  </ul>
 
-  <!-- Ionicon -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <div class="legende" id="legende">
+    <button class="touche" type="button" data-pas="-1" aria-label="Objet précédent"><svg viewBox="0 0 14 16" aria-hidden="true"><path fill="currentColor" d="M12 1.500v13L1.500 8z"/></svg></button>
+    <a href="competences/" tabindex="-1" aria-hidden="true"></a>
+    <button class="touche" type="button" data-pas="1" aria-label="Objet suivant"><svg viewBox="0 0 14 16" aria-hidden="true"><path fill="currentColor" d="M2 1.500v13L12.500 8z"/></svg></button>
+  </div>
+</main>
 
+<footer class="pied">
+  <p>Ilyes Brahim, 2026</p>
+  <ul>
+    <li><a href="https://github.com/IlyesBrhm" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/ilyes-brahim-6b3693303/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="mailto:ilyesb2006@gmail.com">ilyesb2006@gmail.com</a></li>
+    <li><a href="tel:+33651750313">06 51 75 03 13</a></li>
+  </ul>
+</footer>
 </body>
-
 </html>
-
-
-
-
-
-
-
-
-
