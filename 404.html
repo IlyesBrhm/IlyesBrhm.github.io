@@ -18,7 +18,7 @@ var REPERES = "main :is(section, article, h1, h2, h3, p, li, figure, dt, dd, pre
 function reprendre() {
   try {
     var p = sessionStorage.getItem("place"), x = p && document.querySelectorAll(REPERES)[p.split(",")[0]]; if (!x) return;
-    sessionStorage.removeItem("place"); scrollBy(0, x.getBoundingClientRect().top - p.split(",")[1]);
+    if (document.readyState !== "loading") sessionStorage.removeItem("place"); scrollBy(0, x.getBoundingClientRect().top - p.split(",")[1]);
   } catch (x) {}
 }
 addEventListener("pagereveal", function (ev) {

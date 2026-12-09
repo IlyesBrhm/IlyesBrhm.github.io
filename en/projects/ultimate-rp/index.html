@@ -32,7 +32,7 @@ var REPERES = "main :is(section, article, h1, h2, h3, p, li, figure, dt, dd, pre
 function reprendre() {
   try {
     var p = sessionStorage.getItem("place"), x = p && document.querySelectorAll(REPERES)[p.split(",")[0]]; if (!x) return;
-    sessionStorage.removeItem("place"); scrollBy(0, x.getBoundingClientRect().top - p.split(",")[1]);
+    if (document.readyState !== "loading") sessionStorage.removeItem("place"); scrollBy(0, x.getBoundingClientRect().top - p.split(",")[1]);
   } catch (x) {}
 }
 addEventListener("pagereveal", function (ev) {
@@ -45,6 +45,7 @@ addEventListener("pagereveal", function (ev) {
   } catch (x) {}
 });
 </script>
+<link rel="expect" href="#pied" blocking="render">
 <script src="../../../script.js" defer></script>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}}]},"eagerness":"moderate"}]}</script>
 </head>
@@ -96,7 +97,7 @@ addEventListener("pagereveal", function (ev) {
 </a>
 </main>
 
-<footer class="pied">
+<footer class="pied" id="pied">
   <p>Ilyes Brahim, 2026</p>
   <ul>
     <li><a href="https://github.com/IlyesBrhm" target="_blank" rel="noopener">GitHub</a></li>

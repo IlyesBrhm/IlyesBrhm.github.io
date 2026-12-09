@@ -13,7 +13,11 @@
   };
 
   /* ------------------------------------------------ Changer de langue : le choix est retenu pour la prochaine visite, et on retombe au même endroit de la page */
-  window.reprendre(); try { sessionStorage.removeItem("place"); } catch { /* navigation privée */ }
+  try {
+    const place = sessionStorage.getItem("place"); window.reprendre(); sessionStorage.removeItem("place"); const y = scrollY;
+    /* La police peut arriver après : si personne n'a encore fait défiler, on se recale */
+    if (place) document.fonts.ready.then(() => { if (Math.abs(scrollY - y) < 2 && !sessionStorage.getItem("place")) { sessionStorage.setItem("place", place); window.reprendre(); } });
+  } catch { /* navigation privée */ }
   $$(".langues a").forEach((a) => a.addEventListener("click", (ev) => {
     const tous = $$(window.REPERES), b = tous.map((x) => x.getBoundingClientRect()); let i = b.findIndex((r, n) => r.height && r.top > 74 && r.top < innerHeight && !tous[n].closest(".recit"));
     if (i < 0) i = b.findLastIndex((r) => r.height && r.top <= 74 && r.bottom > 74); /* au milieu d'une grande image */
