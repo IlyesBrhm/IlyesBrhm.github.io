@@ -226,7 +226,7 @@ html[lang="fr"] .seulement-en, html[lang="en"] .seulement-fr { display: none; } 
 
 /* Jouer dans la page */
 .jouer { position: absolute; z-index: 2; left: 50%; bottom: 8%; translate: -50% 0; white-space: nowrap; padding: 16px 30px 17px; font-size: 20px; view-transition-name: lancer; }
-.jouer[data-jeu="site"] { bottom: 4%; }
+.jouer[data-site] { bottom: 4%; }
 .commandes { display: flex; align-items: center; gap: 14px; min-height: 50px; margin: 14px 7px 0; color: var(--doux); font-size: 16px; line-height: 1.4; }
 .commandes p { margin-right: auto; }
 .commandes .touche { flex: none; padding: 10px 15px 11px; font-size: 16px; }

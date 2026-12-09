@@ -1,0 +1,45 @@
+/* Ajouts de la démo : la barre du haut, les encadrés « Démo » et quelques règles pour les petits écrans.
+   Le reste de l'apparence vient de style.css, le fichier de l'application d'origine, inchangé. */
+.demo-barre { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 8px 16px; background: #161616; color: #e9e9e9; font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+.demo-barre b, .demo-aide b { flex: none; padding: 1px 7px; border-radius: 4px; background: #c9a05f; color: #161616; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; }
+.demo-barre a { color: #e9e9e9; }
+.demo-barre label { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.demo-barre select { width: auto; max-width: 64vw; margin: 0; padding: 4px 8px; border: 1px solid #555; border-radius: 4px; background: #262626; color: #fff; font: inherit; }
+.demo-barre button { padding: 4px 12px; border: 1px solid #555; border-radius: 4px; background: none; color: inherit; font: inherit; cursor: pointer; }
+.demo-barre button:hover, .demo-barre select:hover { border-color: #c9a05f; }
+.demo-aide { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; max-width: 900px; margin: 30px auto 0; padding: 12px 16px; border-radius: 8px; background: #161616; color: #e9e9e9; font-size: .95rem; line-height: 1.5; text-align: left; }
+.demo-aide code { padding: 1px 5px; border-radius: 3px; background: #2e2e2e; font-size: .9em; word-break: break-all; }
+.demo-boutons { display: flex; flex-wrap: wrap; gap: 8px; }
+.demo-aide button { padding: 6px 12px; border: 0; border-radius: 4px; background: #c9a05f; color: #161616; font: inherit; font-weight: 600; cursor: pointer; }
+.demo-aide button:hover { background: #d8b274; }
+.arret { padding: 8px; }
+/* Dans l'original, le fond gris des cellules d'en-tête cache le fond sombre de la ligne : le texte blanc devenait illisible */
+.table-barman th { background: none; }
+
+@media (max-width: 700px) {
+  .demo-texte { display: none; }
+  .demo-barre { gap: 6px 10px; padding: 8px 12px; }
+  .demo-barre label { flex: 1 1 150px; min-width: 0; margin-left: 0; }
+  .demo-barre select { flex: 1; min-width: 0; max-width: none; }
+  .demo-mot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  header { position: relative; flex-wrap: wrap; gap: 12px; padding: 14px 18px; }
+  /* La cloche passe en haut à droite : son menu, aligné sur elle, reste dans l'écran */
+  .notif-zone { position: absolute !important; top: 18px; right: 18px; }
+  .notif-dropdown { width: min(300px, calc(100vw - 36px)); }
+  .table-standard td select { min-width: 140px; }
+  .table-standard td input[type="number"] { min-width: 70px; }
+  .header-right { flex-wrap: wrap; }
+  nav { flex-wrap: wrap; gap: 6px 18px; }
+  nav a { font-size: 1rem; }
+  .nav-badge-asso, .nav-user-name { margin-left: 0; }
+  .main-content { padding: 24px 16px; }
+  .hero-section { padding: 40px 0; }
+  .hero-title { font-size: 38px; }
+  .hero-actions { flex-wrap: wrap; }
+  .page-title { font-size: 1.6rem; }
+  .features-grid { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+  .main-content .d-flex { flex-wrap: wrap; gap: 10px; }
+  .form-container { padding: 20px; overflow-x: auto; }
+  .form-container-center { margin: 30px auto; }
+  .cookie-banner button { margin: 10px 0 0 !important; }
+}

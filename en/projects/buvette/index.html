@@ -69,15 +69,17 @@ addEventListener("pagereveal", function (ev) {
 <main id="contenu">
 <article class="projet" style="--c:#e9b44c">
   <div class="scene" id="scene">
-    <figure class="ecran-plat"><button type="button" data-loupe="../../../images/projets/buvette-1-2000.webp" aria-label="Enlarge the image"><img src="../../../images/projets/buvette-1-1200.webp" srcset="../../../images/projets/buvette-1-800.webp 800w, ../../../images/projets/buvette-1-1200.webp 1200w, ../../../images/projets/buvette-1-2000.webp 2000w" sizes="(max-width: 1000px) 94vw, min(66vw, 158svh)" width="1600" height="1000" alt="Illustration: a snack bar counter under a striped awning, with a touchscreen till, cans and cups." fetchpriority="high" decoding="async" style="view-transition-name:image-buvette"></button></figure>
+    <figure class="ecran-plat"><img src="../../../images/projets/buvette-1-1200.webp" srcset="../../../images/projets/buvette-1-800.webp 800w, ../../../images/projets/buvette-1-1200.webp 1200w, ../../../images/projets/buvette-1-2000.webp 2000w" sizes="(max-width: 1000px) 94vw, min(66vw, 158svh)" width="1600" height="1000" alt="Illustration: a snack bar counter under a striped awning, with a touchscreen till, cans and cups." fetchpriority="high" decoding="async" style="view-transition-name:image-buvette"></figure>
 
+    <button class="touche claire jouer" id="jouer" type="button" data-jeu="buvette" data-site data-src="../../../demos/buvette/en.html">Browse the app</button>
+    <div class="commandes" data-titre="Buvette" hidden><p>A copy of the app with made-up data: nothing is sent. Use the bar at the top to switch accounts.</p><button class="touche" type="button" data-grand>Full screen</button><button class="touche" type="button" data-quitter>Close the app</button></div>
   </div>
   <div>
     <h1>Buvette</h1>
     <p class="sorte">Web application, November 2025 to January 2026</p>
     <p class="resume">Running a club’s snack bar (a “buvette” in French) without a notebook or a calculator: accounts, purchases at the counter, stock and inventories.</p>
     <ul class="faits">
-      <li>Three roles with different permissions: customer, bartender, administrator.</li>
+      <li>Four roles with different permissions: customer, bartender, manager and administrator.</li>
       <li>MVC web application to manage accounts and transactions.</li>
       <li>Design of the relational database.</li>
       <li>Inventory and stock tracking.</li>
@@ -88,7 +90,7 @@ addEventListener("pagereveal", function (ev) {
       <dt>Tools</dt><dd>PHP, JavaScript, SQL, MVC</dd>
       <dt>Skills</dt><dd><a href="../../skills/#data">Managing data</a>, <a href="../../skills/#project">Running a project</a></dd>
     </dl>
-    <p class="note">The picture is an illustration.</p>
+    <p class="note">The picture is an illustration. The original app runs on PHP with a MySQL database; the one you can browse here has the same screens and rules, rewritten in JavaScript, with made-up data.</p>
   </div>
 </article>
 

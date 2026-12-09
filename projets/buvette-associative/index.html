@@ -69,15 +69,17 @@ addEventListener("pagereveal", function (ev) {
 <main id="contenu">
 <article class="projet" style="--c:#e9b44c">
   <div class="scene" id="scene">
-    <figure class="ecran-plat"><button type="button" data-loupe="../../images/projets/buvette-1-2000.webp" aria-label="Agrandir l'image"><img src="../../images/projets/buvette-1-1200.webp" srcset="../../images/projets/buvette-1-800.webp 800w, ../../images/projets/buvette-1-1200.webp 1200w, ../../images/projets/buvette-1-2000.webp 2000w" sizes="(max-width: 1000px) 94vw, min(66vw, 158svh)" width="1600" height="1000" alt="Illustration : le comptoir d&#39;une buvette sous un store rayé, avec une caisse tactile, des canettes et des gobelets." fetchpriority="high" decoding="async" style="view-transition-name:image-buvette"></button></figure>
+    <figure class="ecran-plat"><img src="../../images/projets/buvette-1-1200.webp" srcset="../../images/projets/buvette-1-800.webp 800w, ../../images/projets/buvette-1-1200.webp 1200w, ../../images/projets/buvette-1-2000.webp 2000w" sizes="(max-width: 1000px) 94vw, min(66vw, 158svh)" width="1600" height="1000" alt="Illustration : le comptoir d&#39;une buvette sous un store rayé, avec une caisse tactile, des canettes et des gobelets." fetchpriority="high" decoding="async" style="view-transition-name:image-buvette"></figure>
 
+    <button class="touche claire jouer" id="jouer" type="button" data-jeu="buvette" data-site data-src="../../demos/buvette/">Naviguer dans l’application</button>
+    <div class="commandes" data-titre="Buvette associative" hidden><p>Une copie de l’application avec des données fictives : rien n’est envoyé. La barre du haut change de compte.</p><button class="touche" type="button" data-grand>Plein écran</button><button class="touche" type="button" data-quitter>Fermer l’application</button></div>
   </div>
   <div>
     <h1>Buvette associative</h1>
     <p class="sorte">Application web, novembre 2025 à janvier 2026</p>
     <p class="resume">Tenir la buvette d’une association sans cahier ni calculatrice : comptes, achats au comptoir, stocks et inventaires.</p>
     <ul class="faits">
-      <li>Trois rôles avec des droits différents : client, barman, administrateur.</li>
+      <li>Quatre rôles avec des droits différents : client, barman, gestionnaire et administrateur.</li>
       <li>Application web en MVC pour gérer les comptes et les transactions.</li>
       <li>Conception de la base de données relationnelle.</li>
       <li>Inventaire et suivi des stocks.</li>
@@ -88,7 +90,7 @@ addEventListener("pagereveal", function (ev) {
       <dt>Outils</dt><dd>PHP, JavaScript, SQL, MVC</dd>
       <dt>Au BUT</dt><dd><a href="../../competences/#donnees">Gérer des données</a>, <a href="../../competences/#projet">Conduire un projet</a></dd>
     </dl>
-    <p class="note">L’image est une illustration.</p>
+    <p class="note">L’image est une illustration. L’application d’origine tourne en PHP avec une base MySQL ; celle qu’on visite ici en reprend les écrans et les règles, réécrits en JavaScript, avec des données fictives.</p>
   </div>
 </article>
 

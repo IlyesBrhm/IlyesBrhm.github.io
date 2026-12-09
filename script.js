@@ -101,7 +101,7 @@
   /* ------------------------------------------------ Page d'un projet : jouer, ou naviguer sur un vrai site, sans quitter la page */
   const jouer = $("#jouer");
   if (jouer) {
-    const scene = $("#scene"), cadre = $(".ecran-plat", scene), commandes = $(".commandes", scene), site = jouer.dataset.jeu === "site"; let partie = null, jeu = null;
+    const scene = $("#scene"), cadre = $(".ecran-plat", scene), commandes = $(".commandes", scene), site = "site" in jouer.dataset; let partie = null, jeu = null;
     /* Le site garde sa largeur d'ordinateur et il est réduit à la taille du cadre ; sur téléphone, c'est sa version mobile, à taille réelle */
     const ajuster = () => { if (!partie) return; const l = cadre.clientWidth, k = l < 700 ? 1 : Math.min(1, l / 1240); partie.style.cssText = `width:${l / k}px;height:${cadre.clientHeight / k}px;transform:scale(${k})`; }, taille = new ResizeObserver(ajuster);
     function lancer() {
@@ -117,7 +117,19 @@
       }
       partie.focus({ preventScroll: true });
     }
-    function quitter() { if (!partie) return; if (jeu) jeu.detruire(); taille.disconnect(); partie.remove(); partie = jeu = null; document.body.classList.remove("en-partie"); jouer.hidden = false; commandes.hidden = true; jouer.focus({ preventScroll: true }); }
+    /* La buvette met ses pages dans l'historique du navigateur et les numérote (history.state.i). En la fermant, on revient d'abord à la page du lancement,
+       sinon « Précédent » resterait plusieurs fois sur cette page. Le cadre n'est retiré qu'ensuite : certains navigateurs effacent ses pages de l'historique avec lui. */
+    function quitter() {
+      if (!partie) return;
+      const f = partie; let pas = 0;
+      try { pas = Math.min(f.contentWindow.history.state?.i || 0, history.length - 1); } catch (e) { /* un site d'un autre domaine ne montre pas son historique */ }
+      if (jeu) jeu.detruire(); taille.disconnect(); partie = jeu = null;
+      document.body.classList.remove("en-partie"); jouer.hidden = false; commandes.hidden = true; jouer.focus({ preventScroll: true });
+      if (pas > 0) {
+        let fait = false; const retirer = () => { if (!fait) { fait = true; f.remove(); } };
+        f.style.visibility = "hidden"; f.contentWindow.addEventListener("popstate", retirer, { once: true }); setTimeout(retirer, 1000); history.go(-pas);
+      } else f.remove();
+    }
     jouer.addEventListener("click", lancer);
     $("[data-quitter]", scene).addEventListener("click", quitter);
     const grand = $("[data-grand]", scene); if (cadre.requestFullscreen) grand.addEventListener("click", () => cadre.requestFullscreen().then(() => partie && partie.focus(), () => {})); else grand.hidden = true;
